@@ -1,0 +1,5 @@
+RESULT nx=560 ny=560 nz=560 procs=1 px=1 py=1 threads=1 overlap=1 nbnorm=1 iters=94 time=153.989433 err=3.354367e-08 lastdiff=8.719328e-09 sum=1.7311949595e+08 t_border=1.1852 t_post=0.0009 t_inner=152.7972 t_wait=0.0007 t_norm=0.0053
+RESULT nx=560 ny=560 nz=560 procs=2 px=2 py=1 threads=1 overlap=1 nbnorm=1 iters=94 time=130.935996 err=3.354367e-08 lastdiff=8.719328e-09 sum=1.7311949595e+08 t_border=1.4460 t_post=0.0036 t_inner=129.3644 t_wait=0.1515 t_norm=0.0051
+RESULT nx=560 ny=560 nz=560 procs=4 px=2 py=2 threads=1 overlap=1 nbnorm=1 iters=94 time=115.295037 err=3.354367e-08 lastdiff=8.719328e-09 sum=1.7311949595e+08 t_border=1.6741 t_post=0.0851 t_inner=112.9771 t_wait=0.5953 t_norm=0.0345
+RESULT nx=560 ny=560 nz=560 procs=8 px=4 py=2 threads=1 overlap=1 nbnorm=1 iters=94 time=61.612527 err=3.354367e-08 lastdiff=8.719328e-09 sum=1.7311949595e+08 t_border=1.3517 t_post=0.1285 t_inner=59.9493 t_wait=0.7798 t_norm=0.5177
+RESULT nx=560 ny=560 nz=560 procs=16 px=4 py=4 threads=1 overlap=1 nbnorm=1 iters=94 time=30.888696 err=3.354367e-08 lastdiff=8.719328e-09 sum=1.7311949595e+08 t_border=0.9327 t_post=0.2587 t_inner=29.5777 t_wait=0.3721 t_norm=0.3824
